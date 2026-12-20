@@ -1,2 +1,4 @@
 .deps/
 artifacts/
+.deploys/
+.states/
